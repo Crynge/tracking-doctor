@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Tests (stdlib only, nothing to install)
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: Example audit must find the planted errors (exit 1)
+        run: |
+          PYTHONPATH=src python -m tracking_doctor examples/checkout.har examples/capi-events.json --now 2026-12-11T12:00:00Z && exit 1 || test $? -eq 1
