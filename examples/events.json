@@ -1,0 +1,15 @@
+{
+  "events": [
+    {
+      "platform": "ga4",
+      "source": "server",
+      "name": "purchase",
+      "event_id": "ord-2001",
+      "timestamp": "2026-12-11T11:00:00Z",
+      "value": 79.0,
+      "currency": "USD",
+      "transaction_id": "ord-2001",
+      "params": {}
+    }
+  ]
+}

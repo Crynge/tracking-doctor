@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tracking-doctor"
+version = "0.1.0"
+description = "Offline GA4/Meta tracking audits from HAR files and event JSON: deduplication, consent, duplicate purchases, PII leaks."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Sameer Alam" }]
+keywords = ["ga4","meta-capi","server-side-gtm","har","tracking-audit","analytics"]
+dependencies = []
+
+[project.scripts]
+tracking-doctor = "tracking_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

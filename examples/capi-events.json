@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "event_name": "Purchase",
+      "event_time": 1796983502,
+      "event_id": "ord-1001",
+      "action_source": "website",
+      "custom_data": {
+        "value": 4499,
+        "currency": "INR",
+        "transaction_id": "ord-1001"
+      },
+      "user_data": {
+        "em": [
+          "<hashed-in-real-life>"
+        ]
+      }
+    },
+    {
+      "event_name": "Purchase",
+      "event_time": 1795946702,
+      "event_id": "ord-0990",
+      "action_source": "website",
+      "custom_data": {
+        "value": 1299
+      },
+      "user_data": {}
+    }
+  ]
+}
